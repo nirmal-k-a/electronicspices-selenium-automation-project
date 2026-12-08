@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ElectronicSpicesSuite">
+  <test name="EndToEnd">
+    <classes>
+      <class name="tests.EndToEndTests"/>
+    </classes>
+  </test>
+</suite>
